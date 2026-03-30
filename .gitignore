@@ -1,0 +1,110 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual environment
+
+.venv/
+venv/
+env/
+
+# =========================
+
+# Jupyter / notebooks
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Environment variables
+
+# =========================
+
+.env
+.env.*
+
+# =========================
+
+# Airflow
+
+# =========================
+
+airflow.db
+airflow.cfg
+webserver_config.py
+logs/
+*.pid
+
+# =========================
+
+# PySpark / Data files
+
+# =========================
+
+data/
+*.parquet
+*.json
+*.csv
+
+# Spark output folders
+
+*_SUCCESS
+*.crc
+
+# =========================
+
+# OS / System
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# VSCode / IDE
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# Docker
+
+# =========================
+
+*.tar
+*.gz
+*.zip
+
+# =========================
+
+# Build / cache
+
+# =========================
+
+build/
+dist/
+*.egg-info/
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.out
+*.err
